@@ -1,0 +1,30 @@
+Risk Management – Passport Automation System
+
+1. What is Risk Management?
+Risk Management is the process of identifying, analyzing, evaluating and controlling possible risks that may affect a software project.
+
+A risk is an uncertain event that may cause problems or losses in a project.
+
+Example: In the Passport Automation System, server failure may stop users from applying for passports online.
+2. Aim
+To prepare the Risk Management document for the Passport Automation System.
+3. Why is Risk Management important?
+1. Helps identify problems before they occur.
+2. Reduces project failures.
+3. Protects user data.
+4. Saves time and cost.
+5. Improves software reliability and security.
+4. Risk Identification
+In our project, we identified 10 risks.
+Risk ID	Risk	Probability	Impact	Risk level
+R1	Loss of applicant data	Medium	High	High
+R2	Unauthorized access	Medium	High	High
+R3	Server failure	Medium	High	High
+R4	Requirements changes	High	Medium	High
+R5	Delay in development	Medium	Medium	Medium
+R6	Document upload failure	Medium	Medium	Medium
+R7	Database corruption	Low	High	Medium
+R8	Payment processing failure	Medium	High	High
+R9	Integration failure with external services	Medium	High	High
+R10	Insufficient testing	Medium	High	High
+
